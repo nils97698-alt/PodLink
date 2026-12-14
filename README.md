@@ -50,7 +50,7 @@ Prefer a ZIP? It’s on the [Releases](../../releases/latest) page too.
 ## Privacy
 
 PodLink collects no data and never connects to the internet. Everything stays on your PC – details in
-[DATENSCHUTZ.md](DATENSCHUTZ.md).
+[PRIVACY.md](PRIVACY.md) (Deutsch: [DATENSCHUTZ.md](DATENSCHUTZ.md)).
 
 ## Good to know
 
