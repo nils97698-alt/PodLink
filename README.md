@@ -3,9 +3,9 @@
 **Battery levels and quick connect for wireless headphones on Windows 11.**
 Works with AirPods – and with any other Bluetooth headphones or speakers.
 
-### [⬇ Download PodLink](../../releases/latest)
+### [⬇ Download PodLink](../../releases/latest/download/PodLink-Setup.exe)
 
-Free · no account · no ads · fully offline
+Free · no account · no ads · fully offline · one file, double-click to install
 
 <p>
   <img src="bilder/karte-dunkel.png" width="360" alt="Battery card in dark mode">
@@ -26,18 +26,21 @@ Free · no account · no ads · fully offline
 
 <img src="bilder/einstellungen.png" width="720" alt="Settings with sidebar">
 
-## Install (1 minute)
+## Install (30 seconds)
 
-1. Click **Download PodLink** above and download `PodLink-…-win-x64.zip`.
-2. Right-click the ZIP file → **Extract all**.
-3. Double-click **PodLink.exe** in the extracted folder.
-   If you see *“Windows protected your PC”*: **More info** → **Run anyway**.
-   (Windows shows this for new apps without a paid certificate. PodLink doesn’t send any data.)
-4. Click **Install** in the window. Done – PodLink now runs quietly in the background and starts with Windows.
-   You can delete the downloaded folder afterwards.
+1. Click **Download PodLink** above – you get one file, `PodLink-Setup.exe`.
+2. Double-click it. PodLink installs itself and opens. That’s it.
 
-**Update:** download the new version, extract it, run `PodLink.exe` and click *Install* again. Your settings are kept.
+If Windows asks first:
+- Your browser says the file *“isn’t commonly downloaded”* → **Keep**.
+- *“Windows protected your PC”* → **More info** → **Run anyway**.
+
+(Windows shows this for new apps without a paid certificate. PodLink doesn’t send any data.)
+PodLink then runs quietly in the background and starts with Windows. You can delete the downloaded file.
+
+**Update:** download and run the new `PodLink-Setup.exe` – your settings are kept.
 **Uninstall:** Windows Settings → Apps → PodLink → Uninstall (or in PodLink under *General*).
+Prefer a ZIP? It’s on the [Releases](../../releases/latest) page too.
 
 ## Requirements
 
@@ -61,9 +64,8 @@ PodLink collects no data and never connects to the internet. Everything stays on
 **Akkustand und schnelles Verbinden für kabellose Kopfhörer unter Windows 11.** Funktioniert mit AirPods und allen
 anderen Bluetooth-Kopfhörern und -Lautsprechern. Kostenlos, ohne Konto, ohne Werbung, komplett offline.
 
-**Installieren:** ZIP unter [Releases](../../releases/latest) laden, Rechtsklick → *Alle extrahieren*, `PodLink.exe`
-starten (bei *„Der Computer wurde durch Windows geschützt“*: *Weitere Informationen* → *Trotzdem ausführen*),
-dann auf **Installieren** klicken.
+**Installieren:** oben auf *Download PodLink* klicken und `PodLink-Setup.exe` doppelklicken – fertig.
+Bei *„Der Computer wurde durch Windows geschützt“*: *Weitere Informationen* → *Trotzdem ausführen*.
 
 ---
 
